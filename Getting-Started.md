@@ -8,7 +8,7 @@ TIE needs **Java 25**. Use `tie-core` on its own, or the Spring Boot starter (se
 <dependency>
     <groupId>io.github.tie-integration-engine</groupId>
     <artifactId>tie-core</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
 </dependency>
 ```
 
