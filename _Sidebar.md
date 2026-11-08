@@ -18,3 +18,6 @@
 - [Errors and Warnings](Errors-and-Warnings)
 - [Security](Security)
 - [Design Notes and FAQ](Design-Notes-and-FAQ)
+
+**Contributing**
+- [Repositories and Building](Repositories-and-Building)

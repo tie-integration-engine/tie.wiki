@@ -1,1 +1,1 @@
-TIE is MIT-licensed · [Repository](https://github.com/tie-integration-engine/tie) · [Changelog](https://github.com/tie-integration-engine/tie/blob/main/CHANGELOG.md)
+TIE is MIT-licensed · [tie](https://github.com/tie-integration-engine/tie) · [tie-core](https://github.com/tie-integration-engine/tie-core) · [tie-spring-boot-starter](https://github.com/tie-integration-engine/tie-spring-boot-starter) · [Changelog](https://github.com/tie-integration-engine/tie/blob/main/CHANGELOG.md)

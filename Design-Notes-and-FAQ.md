@@ -46,6 +46,12 @@ claim the same file silently: a name that matches two layouts fails the run.
 Java 25, Jackson 3, Apache POI 5.5, Commons CSV 1.14, JSch 2 (`com.github.mwiede`), SLF4J 2 and, for the
 starter, Spring Boot 4.1.
 
+## Why are the modules in separate repositories?
+
+Each module has its own repository, issues and history, while the aggregator keeps the parent pom, the
+examples and one version for everything. They are linked as git submodules; see
+[Repositories and Building](Repositories-and-Building) for cloning, changing a module and releasing.
+
 ## Is there a `module-info`?
 
 No. POI depends on a library without a stable module name, so `tie-core` is an automatic module named

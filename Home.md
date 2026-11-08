@@ -13,7 +13,7 @@ records go to your consumer, and a result with the new state comes out for you t
 | **Java** | 25 or later |
 | **Artifacts** | `io.github.tie-integration-engine:tie-core`, `io.github.tie-integration-engine:tie-spring-boot-starter` |
 | **License** | MIT |
-| **Source** | [tie-integration-engine/tie](https://github.com/tie-integration-engine/tie) |
+| **Source** | [tie](https://github.com/tie-integration-engine/tie) (aggregator), [tie-core](https://github.com/tie-integration-engine/tie-core) and [tie-spring-boot-starter](https://github.com/tie-integration-engine/tie-spring-boot-starter), as git submodules: see [Repositories and Building](Repositories-and-Building) |
 
 ## What it does
 
@@ -52,3 +52,4 @@ records go to your consumer, and a result with the new state comes out for you t
 - [Spring Boot](Spring-Boot)
 - [Security](Security)
 - [Design Notes and FAQ](Design-Notes-and-FAQ)
+- [Repositories and Building](Repositories-and-Building)
